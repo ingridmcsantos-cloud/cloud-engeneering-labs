@@ -92,7 +92,6 @@ Screenshots of the commands and outputs are in the [`screenshots/`](./screenshot
 - Verifying changes by reading system files (`/etc/passwd`, `/etc/group`).
 - Connecting to and operating a remote instance over SSH.
 
-<!-- Optional: add a real issue you ran into and how you solved it. -->
 
 ## Next Steps
 
